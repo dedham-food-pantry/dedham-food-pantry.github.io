@@ -157,7 +157,7 @@ nav {
 
 /* This is the green from our logo. */
 nav.menu ul, nav.menu .menu__toggle {
-  background: #477000;
+  background: #497135;
 }
 
 /* Shrink the nav bar's vertical padding. */
@@ -381,12 +381,12 @@ input {
 footer {
 	font-size: .75rem;
 	padding: 6px 25px;
-  background: #477000;
+  background: #497135;
   color: #e7e7e7;
 }
 
 .content a, .warning a {
-  color: #477000;
+  color: #497135;
 	text-decoration: underline;
 }
 
@@ -543,7 +543,7 @@ footer a:focus-visible {
 	font-weight: 700;
 	color: #fff !important;
 	text-decoration: none !important;
-	background: #477000;
+	background: #497135;
 	border-radius: 6px;
 }
 
@@ -565,7 +565,7 @@ footer a:focus-visible {
 	margin: 0 0 1rem;
 	padding: 1rem 1.25rem;
 	background: #fff;
-	border-left: 6px solid #477000;
+	border-left: 6px solid #497135;
 	border-radius: 6px;
 }
 
@@ -585,7 +585,7 @@ footer a:focus-visible {
 	text-align: center;
 	font-weight: 700;
 	color: #fff;
-	background: #477000;
+	background: #497135;
 	border-radius: 50%;
 }
 
@@ -636,7 +636,7 @@ footer a:focus-visible {
 	margin: 0;
 	padding: 1rem 1.25rem;
 	background: #fff;
-	border-top: 5px solid #477000;
+	border-top: 5px solid #497135;
 	border-radius: 6px;
 }
 
@@ -644,7 +644,7 @@ footer a:focus-visible {
 	display: block;
 	font-size: 1.75rem;
 	font-weight: 700;
-	color: #477000;
+	color: #497135;
 }
 
 .home-contact {
@@ -736,7 +736,7 @@ nav.menu {
 	margin: 0 !important;
 	padding: 1rem 1.25rem;
 	background: #fff;
-	border-top: 5px solid #477000;
+	border-top: 5px solid #497135;
 	border-radius: 6px;
 }
 
@@ -749,7 +749,7 @@ nav.menu {
 	margin: 0 0 0.5rem;
 	font-size: 1.5rem;
 	font-weight: 700;
-	color: #477000;
+	color: #497135;
 }
 
 .shop-hours__note {
@@ -765,7 +765,7 @@ nav.menu {
 .pantry-town {
 	margin-top: 2rem;
 	padding-bottom: 0.25rem;
-	border-bottom: 2px solid #477000;
+	border-bottom: 2px solid #497135;
 	scroll-margin-top: 1rem;
 }
 
@@ -773,7 +773,7 @@ nav.menu {
 	margin: 1rem 0;
 	padding: 1rem 1.25rem;
 	background: #fff;
-	border-left: 6px solid #477000;
+	border-left: 6px solid #497135;
 	border-radius: 6px;
 }
 
@@ -847,11 +847,11 @@ nav.menu {
 }
 
 .cta-banner--match {
-	border-color: #477000;
+	border-color: #497135;
 }
 
 .cta-banner--match .cta-banner__title {
-	color: #477000;
+	color: #497135;
 }
 
 /* Banner with a logo beside the text */
@@ -904,7 +904,7 @@ nav.menu {
 	width: 44px;
 	height: 44px;
 	border-radius: 50%;
-	color: #477000 !important;
+	color: #497135 !important;
 	background: #fff;
 	text-decoration: none !important;
 }
@@ -929,7 +929,7 @@ nav.menu {
 .needs__group {
 	padding: 1rem 1.25rem;
 	background: #fff;
-	border-top: 5px solid #477000;
+	border-top: 5px solid #497135;
 	border-radius: 6px;
 }
 
