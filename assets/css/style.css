@@ -834,11 +834,7 @@ nav.menu {
 	max-width: none;
 }
 
-.cta-banner--trot {
-	border-color: #8a4500;
-}
-
-.cta-banner--trot .cta-banner__title {
+.cta-banner__title {
 	color: #8a4500;
 }
 
@@ -851,12 +847,6 @@ nav.menu {
 }
 
 /* Banner with a logo beside the text */
-.cta-banner--trot {
-	display: flex;
-	align-items: center;
-	gap: 1.5rem;
-}
-
 .cta-banner__logo {
 	flex: 0 0 auto;
 	width: 150px;
@@ -868,10 +858,6 @@ nav.menu {
 }
 
 @media screen and (max-width: 600px) {
-	.cta-banner--trot {
-		flex-direction: column;
-		text-align: center;
-	}
 	.cta-banner__logo {
 		width: 160px;
 	}

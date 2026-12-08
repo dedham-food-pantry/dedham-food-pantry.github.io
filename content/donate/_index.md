@@ -5,8 +5,6 @@ description: Your donation helps feed Dedham families. Give money online, donate
 ---
 {{< giving-tuesday >}}
 
-{{< ride-stride >}}
-
 Your gift helps feed more than 500 Dedham households. We're run entirely by volunteers, and the Pantry is a 501(c)(3) nonprofit, so donations are fully tax deductible.
 
 <div class="ways">

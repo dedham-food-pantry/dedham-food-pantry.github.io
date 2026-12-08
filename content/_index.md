@@ -3,11 +3,7 @@ layout: single
 ---
 <h1 class="visually-hidden">Dedham Food Pantry</h1>
 
-{{< turkey-trot >}}
-
 {{< giving-tuesday >}}
-
-{{< ride-stride >}}
 
 <p class="home-lead">Our mission is to <strong>end hunger in Dedham</strong>. Everyone deserves consistent access to healthy food and the dignity of support without judgment.</p>
 
