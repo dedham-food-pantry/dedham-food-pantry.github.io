@@ -17,7 +17,7 @@ layout: single
 <li><span class="home-stats__number">28,000</span> bags of food a year</li>
 </ul>
 
-We're here for any Dedham resident who needs help due to loss of employment, a reduction in benefits, or living on a limited income. We're non-denominational, non-political, run by volunteers, and funded entirely by [contributions][2] from our community.
+[We're here for any Dedham resident who needs help][3] due to loss of employment, a reduction in benefits, or living on a limited income. We're non-denominational, non-political, run by volunteers, and funded entirely by [contributions][2] from our community.
 
 [Learn more about the Pantry][7]
 
@@ -49,6 +49,7 @@ Dedham, MA 02027
 </div>
 
  [2]: /donate/
+ [3]: /help/
  [4]: mailto:manager@dedhamfoodpantry.org
  [5]: tel:+17812691541
  [7]: /about/
