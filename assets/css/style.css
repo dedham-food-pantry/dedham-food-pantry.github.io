@@ -96,10 +96,6 @@ a {
 	text-decoration: none;
 }
 
-a:hover {
-	color: {{ $highlightColor }};
-}
-
 p {
 	margin: 0 0 1.25rem;
 }
