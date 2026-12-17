@@ -846,6 +846,46 @@ nav.menu {
 	color: #497135;
 }
 
+/* Small one-line notice, solid red so it stands out */
+.cta-banner--small {
+	padding: 0.6rem 1rem;
+	background: #bf2238;
+	border-color: #bf2238;
+	color: #fff;
+}
+
+.home .cta-banner--small {
+	border-top-width: 2px;
+}
+
+.cta-banner--small p {
+	margin: 0;
+}
+
+.cta-banner--small a,
+.cta-banner--small a:visited {
+	color: #fff;
+}
+
+.cta-banner--small a:hover,
+.cta-banner--small a:focus {
+	color: #fff;
+	text-decoration-thickness: 2px;
+}
+
+@media screen and (min-width: 767px) {
+	.cta-banner--small {
+		padding: 1rem 1.5rem;
+		font-size: 1.2rem;
+	}
+
+	.cta-banner--small strong {
+		display: block;
+		font-size: 1.5rem;
+		margin-bottom: 0.25rem;
+	}
+}
+
 /* Banner with a logo beside the text */
 .cta-banner__logo {
 	flex: 0 0 auto;
