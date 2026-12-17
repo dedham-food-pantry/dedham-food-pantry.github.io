@@ -1,0 +1,16 @@
+{{/* Small notice about extra holiday shopping hours, linking to the calendar.
+     Hidden after the end date: left out of builds made after it, and hidden
+     in the browser by the script below (the site only rebuilds when it
+     changes). Change the date to reuse it next year. */}}
+{{- $until := time "2027-01-01T00:00:00-05:00" }}
+{{- if now.Before $until }}
+<aside class="cta-banner cta-banner--small" data-until="{{ $until.Format "2006-01-02T15:04:05-07:00" }}" aria-label="Holiday shopping hours">
+	<p><strong>Extra holiday shopping hours!</strong> We&rsquo;ve added more shopping days this holiday season. <a href="/about/calendar/">See the calendar for dates and times</a>.</p>
+	<script>
+	(function () {
+		var el = document.currentScript.parentNode;
+		if (Date.now() >= Date.parse(el.getAttribute('data-until'))) el.hidden = true;
+	})();
+	</script>
+</aside>
+{{- end }}

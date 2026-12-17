@@ -846,6 +846,24 @@ nav.menu {
 	color: #497135;
 }
 
+/* Small one-line notice */
+.cta-banner--small {
+	padding: 0.6rem 1rem;
+	border-color: #497135;
+}
+
+.home .cta-banner--small {
+	border-top-width: 4px;
+}
+
+.cta-banner--small p {
+	margin: 0;
+}
+
+.cta-banner--small strong {
+	color: #497135;
+}
+
 /* Banner with a logo beside the text */
 .cta-banner__logo {
 	flex: 0 0 auto;
