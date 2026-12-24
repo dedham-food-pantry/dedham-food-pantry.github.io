@@ -6,10 +6,9 @@ weight: 1
 ---
 The Dedham Food Pantry provides food to Dedham residents **at no cost**. To qualify you must **be a Dedham resident** and **meet our income guidelines** which can be found on our [registration form][2].
 
-To register, please [visit the Pantry][1] Tuesday through Friday from 10am to noon and bring these documents with you:
+To register, please [visit the Pantry][1] Tuesday through Friday from 10am to noon and bring:
 
-* **Proof of identity** - A government-issued document with your name and photo: passport, state-issued ID card, driver's license, etc.
-* **Proof of residency** - A document with your name and permanent Dedham address: current rental lease agreement, recent rent receipt, recent utility bill (gas, cable, phone or electric), or recent bank statement.
+* **Proof of Dedham residency** - A recent document with your name and permanent Dedham address, such as: rental/lease agreement, rent receipt, utility bill (gas, cable, phone or electric), bank statement, etc. Printouts are OK as are PDFs on your phone.
 
 You can [download a registration form][2] or fill it out at the Pantry. The form is also available in [español][3] and [kreyòl ayisyen][4].
 

@@ -9,10 +9,7 @@ We provide groceries **at no cost** to Dedham residents who meet our income guid
 <li class="step">
 <h2 class="step__title">Register at the Pantry (one time only)</h2>
 
-Visit us at [600 Washington Street](https://maps.app.goo.gl/TsfNto11XW5p3oYS6) **Tuesday–Friday, 10am–noon**. Bring:
-
-* **Photo ID**, such as a driver's license, state ID or passport
-* **Proof of your Dedham address**, such as a lease, utility bill or bank statement
+Visit us at [600 Washington Street](https://maps.app.goo.gl/TsfNto11XW5p3oYS6) **Tuesday–Friday, 10am–noon**. Bring **proof of your Dedham address**. We'll need a recent document that shows your name and Dedham address, such as a lease, utility bill or bank statement.
 
 You can fill out the registration form at the Pantry, or print it ahead of time: [English](/help/we-can-help/Registration-Form-ENGLISH.pdf) · [Español](/help/we-can-help/Registration-Form-ESPAÑOL.pdf) · [Kreyòl ayisyen](/help/we-can-help/Registration-Form-KREYÒL-AYISYEN.pdf)
 
