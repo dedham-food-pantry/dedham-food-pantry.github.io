@@ -9,7 +9,7 @@ layout: single
 
 <ul class="home-stats">
 <li><span class="home-stats__number">Since 1990</span> serving our neighbors</li>
-<li><span class="home-stats__number">500+</span> Dedham households</li>
+<li><span class="home-stats__number">1000+</span> Dedham households</li>
 <li><span class="home-stats__number">28,000</span> bags of food a year</li>
 </ul>
 
